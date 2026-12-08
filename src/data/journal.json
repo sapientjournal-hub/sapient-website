@@ -1,10 +1,10 @@
 {
   "cycle": {
-    "statusLine": "Submissions closed for Sapient Volume 13: 2025-2026",
-    "open": false,
-    "blurb": "Are you an undergraduate student? A writer? An artist? Sapient would love to publish your art or essay in our next journal or on our blog! Volume 13 will be digitally published in the Spring 2026 semester.",
-    "deadline": "closed",
-    "formUrl": "closed"
+    "statusLine": "Submissions open for Sapient Volume 14: 2026-2027!",
+    "open": true,
+    "blurb": "Are you an undergraduate student? A writer? An artist? Sapient would love to publish your art or essay in our next journal or on our blog! Volume 14 will be digitally published in the Spring 2027 semester.",
+    "deadline": "open",
+    "formUrl": "open"
   },
   "volumes": [
     {
