@@ -50,6 +50,8 @@ collections:
               - { label: Blurb, name: blurb, widget: text }
               - { label: Deadline, name: deadline, widget: string }
               - { label: Submission form link, name: formUrl, widget: string, hint: "Full URL of the Google Form. Used by the \"google form\" link and the Click to Submit button." }
+              - { label: Flyer PDF, name: flyerUrl, widget: file, hint: "The PDF downloaded by \"Download Our Flyer Here\" and by clicking the flyer picture." }
+              - { label: Flyer preview image, name: flyerImage, widget: image, hint: "The flyer picture shown next to the Submit text. Upload a JPG/PNG of the flyer's front page." }
           - label: Volumes
             name: volumes
             widget: list

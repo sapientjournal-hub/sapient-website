@@ -8,8 +8,8 @@ export const site = {
   url: "https://www.sapientjournal.com",
   email: "sapientjournal@gmail.com",
   submitFormUrl: journal.cycle.formUrl,
-  flyerUrl: "/files/sapient-flyer.pdf",
-  flyerImage: "/images/flyer-preview.jpg",
+  flyerUrl: journal.cycle.flyerUrl,
+  flyerImage: journal.cycle.flyerImage,
   credit:
     "Website designed by Max Rose Zimberg and Ruby Mustill. Inspired by prior web design by Sheryl Crespo.",
 };
