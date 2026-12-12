@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { volumes } from "../data/site";
+import { volumes, pages } from "../data/site";
 
 const current = volumes.find((v) => v.current) ?? volumes[0];
 const past = volumes.filter((v) => !v.current);
@@ -9,7 +9,7 @@ const past = volumes.filter((v) => !v.current);
 <Base title="Journal">
   <section class="band">
     <div class="wrap">
-      <h1 class="section-title centered">Read the Journal</h1>
+      <h1 class="section-title centered">{pages.journal.title}</h1>
 
       <div class="volume-hero">
         <a href={current.file}>
@@ -19,7 +19,7 @@ const past = volumes.filter((v) => !v.current);
           <h2 class="section-title">{current.headline}</h2>
           {current.note?.split("\n\n").map((p) => <p style="margin-bottom:1rem;">{p}</p>)}
           <p style="margin-top:1.5rem;">
-            <a class="btn" href={current.file}>Read the PDF</a>
+            <a class="btn" href={current.file}>{pages.journal.readButton}</a>
           </p>
         </div>
       </div>
@@ -28,7 +28,7 @@ const past = volumes.filter((v) => !v.current);
 
   <section class="band band--alt">
     <div class="wrap">
-      <h2 class="section-title centered">Previous Volumes</h2>
+      <h2 class="section-title centered">{pages.journal.previousTitle}</h2>
       <div class="volume-grid">
         {
           past.map((v) => (

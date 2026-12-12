@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "kicker": "Sapient",
+    "title": "The Undergraduate Journal\nof Biological Anthropology",
+    "buttonPrefix": "Read",
+    "background": "/images/hero-background.jpg"
+  },
+  "about": {
+    "title": "About Sapient",
+    "paragraphs": [
+      "Sapient was founded in 2012 by undergraduates of the Evolutionary Biology of the Human Species (EBHS) program within the Ecology, Evolution, and Environmental Biology (E3B) department at Columbia University. We are a student-run annual publication focusing on undergraduate research in biological anthropology.",
+      "Our goal is to provide undergraduates from universities worldwide the opportunity to have their scientific writing peer-reviewed and formally published."
+    ]
+  },
+  "definition": {
+    "word": "sa·pi·ent",
+    "pronunciation": "ˈsāpēənt/",
+    "partOfSpeech": "adjective",
+    "meanings": [
+      "Wise, possessing or expressing great sagacity",
+      "Relating to the human species (*Homo sapiens*)"
+    ],
+    "leftImage": "/images/monkey-portrait-1.jpg",
+    "rightImage": "/images/monkey-portrait-2.jpg"
+  },
+  "topics": {
+    "title": "Our Research Topics",
+    "items": [
+      {
+        "title": "Human Variation & Genetics",
+        "image": "/images/topics/topic-1.jpg"
+      },
+      {
+        "title": "Evolutionary History & Theory",
+        "image": "/images/topics/topic-2.jpg"
+      },
+      {
+        "title": "Primate Behavior & Ecology",
+        "image": "/images/topics/topic-3.jpg"
+      },
+      {
+        "title": "Paleo-Archaeology & Morphology",
+        "image": "/images/topics/topic-4.jpg"
+      }
+    ]
+  },
+  "whatIs": {
+    "title": "What is Biological Anthropology?",
+    "paragraphs": [
+      "Also known as physical anthropology, the study of biological anthropology centers around the biological aspects (e.g. adaptation, variation, behavioral ecology, evolution) of humans and their living and fossil relatives, including non-human primates. Critically, it does so within the framework of evolutionary theory and with attention to biocultural development: that is the interplay of biology and culture."
+    ]
+  },
+  "whyJoin": {
+    "title": "Why Join Sapient?",
+    "items": [
+      {
+        "title": "Peer-Reviewed Feedback",
+        "image": "/images/why-peer-review.jpg"
+      },
+      {
+        "title": "A Platform For Your Writing",
+        "image": "/images/why-platform.jpg"
+      },
+      {
+        "title": "Student Leadership Positions",
+        "image": "/images/why-leadership.jpg"
+      }
+    ]
+  },
+  "join": {
+    "title": "Join the Sapient Team",
+    "paragraphs": [
+      "No experience in biological anthropology necessary! All humans are welcome.",
+      "Join our student group sponsored by the Ecology, Evolution, and Environmental Biology Department (E3B) at Columbia University.",
+      "Seeking Board Editors, Illustrators, Hominin Hub contributors, and more!"
+    ],
+    "boardCardLabel": "Meet the Board",
+    "boardCardImage": "/images/meet-the-team.jpg",
+    "editorCardLabel": "Contact the Editor",
+    "editorCardImage": "/images/letter-from-editor.jpg"
+  },
+  "submit": {
+    "title": "Submit to Sapient",
+    "deadlineLabel": "Submission deadline:",
+    "acceptedText": "Submissions accepted through this",
+    "formLinkText": "google form",
+    "emailText": "— or via email at",
+    "submitButton": "Click to Submit",
+    "flyerButton": "Download Our Flyer Here"
+  },
+  "contact": {
+    "title": "Questions?",
+    "emailLine": "Email us directly at",
+    "image": "/images/questions.jpg"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "journal": {
+    "title": "Read the Journal",
+    "readButton": "Read the PDF",
+    "previousTitle": "Previous Volumes"
+  },
+  "board": {
+    "alumniTitle": "Alumni"
+  },
+  "hub": {
+    "title": "The Hominin Hub",
+    "backLink": "← All Posts"
+  }
+}

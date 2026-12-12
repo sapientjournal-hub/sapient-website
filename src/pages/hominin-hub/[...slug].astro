@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { getCollection, render } from "astro:content";
 import type { GetStaticPaths } from "astro";
+import { pages } from "../../data/site";
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
@@ -19,7 +20,7 @@ const fmt = (d: Date) =>
   <article class="band">
     <div class="wrap">
       <div class="article">
-        <p style="margin-bottom:1.5rem;"><a href="/hominin-hub">&larr; All Posts</a></p>
+        <p style="margin-bottom:1.5rem;"><a href="/hominin-hub">{pages.hub.backLink}</a></p>
         <h1>{post.data.title}</h1>
         <p class="post-card__meta" style="margin-bottom:2rem;">
           {post.data.author} · {fmt(post.data.date)}

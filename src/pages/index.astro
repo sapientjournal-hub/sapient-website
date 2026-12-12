@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site, topics, reasons, cycle, volumes } from "../data/site";
+import { site, home, inline, cycle, volumes } from "../data/site";
 
 const latest = volumes.find((v) => v.current) ?? volumes[0];
 ---
@@ -8,15 +8,13 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
 <Base>
   <!-- ========================================================= HERO ==== -->
   <section class="hero" id="home">
-    <img class="hero__bg" src="/images/hero-background.jpg" alt="" />
+    <img class="hero__bg" src={home.hero.background} alt="" />
     <div class="hero__inner">
       <div class="hero__copy">
-        <p class="hero__kicker">Sapient</p>
-        <h1 class="hero__title">
-          The Undergraduate Journal<br />of Biological Anthropology
-        </h1>
+        <p class="hero__kicker">{home.hero.kicker}</p>
+        <h1 class="hero__title" set:html={inline(home.hero.title)} />
         <p class="hero__cta">
-          <a class="btn" href={latest.file}>Read {latest.label}</a>
+          <a class="btn" href={latest.file}>{home.hero.buttonPrefix} {latest.label}</a>
         </p>
       </div>
     </div>
@@ -25,20 +23,9 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <!-- ======================================================== ABOUT ==== -->
   <section class="band" id="about">
     <div class="wrap centered">
-      <h2 class="section-title">About Sapient</h2>
+      <h2 class="section-title">{home.about.title}</h2>
       <div class="prose">
-        <p>
-          Sapient was founded in 2012 by undergraduates of the Evolutionary
-          Biology of the Human Species (EBHS) program within the Ecology,
-          Evolution, and Environmental Biology (E3B) department at Columbia
-          University. We are a student-run annual publication focusing on
-          undergraduate research in biological anthropology.
-        </p>
-        <p>
-          Our goal is to provide undergraduates from universities worldwide the
-          opportunity to have their scientific writing peer-reviewed and
-          formally published.
-        </p>
+        {home.about.paragraphs.map((p) => <p set:html={inline(p)} />)}
       </div>
     </div>
   </section>
@@ -49,22 +36,21 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
       <div class="entry">
         <img
           class="entry__portrait"
-          src="/images/monkey-portrait-1.jpg"
+          src={home.definition.leftImage}
           alt="Monkey portrait"
           loading="lazy"
         />
         <div class="centered">
-          <p class="entry__word">sa·pi·ent</p>
-          <p class="entry__pron">ˈsāpēənt/</p>
-          <p class="entry__pos">adjective</p>
+          <p class="entry__word">{home.definition.word}</p>
+          <p class="entry__pron">{home.definition.pronunciation}</p>
+          <p class="entry__pos">{home.definition.partOfSpeech}</p>
           <ol style="text-align:left; display:inline-block; margin-top:1.25rem;">
-            <li>Wise, possessing or expressing great sagacity</li>
-            <li>Relating to the human species (<i>Homo sapiens</i>)</li>
+            {home.definition.meanings.map((m) => <li set:html={inline(m)} />)}
           </ol>
         </div>
         <img
           class="entry__portrait"
-          src="/images/monkey-portrait-2.jpg"
+          src={home.definition.rightImage}
           alt="Monkey portrait"
           loading="lazy"
         />
@@ -75,10 +61,10 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <!-- ======================================================= TOPICS ==== -->
   <section class="band">
     <div class="wrap">
-      <h2 class="section-title centered">Our Research Topics</h2>
+      <h2 class="section-title centered">{home.topics.title}</h2>
       <div class="topics">
         {
-          topics.map((t) => (
+          home.topics.items.map((t) => (
             <article class="topic">
               <img src={t.image} alt={t.title} loading="lazy" />
               <h3>{t.title}</h3>
@@ -92,17 +78,9 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <!-- ==================================================== WHAT IS BA === -->
   <section class="band band--dark">
     <div class="wrap centered">
-      <h2 class="section-title">What is Biological Anthropology?</h2>
+      <h2 class="section-title">{home.whatIs.title}</h2>
       <div class="prose">
-        <p>
-          Also known as physical anthropology, the study of biological
-          anthropology centers around the biological aspects (e.g. adaptation,
-          variation, behavioral ecology, evolution) of humans and their living
-          and fossil relatives, including non-human primates. Critically, it
-          does so within the framework of evolutionary theory and with
-          attention to biocultural development: that is the interplay of
-          biology and culture.
-        </p>
+        {home.whatIs.paragraphs.map((p) => <p set:html={inline(p)} />)}
       </div>
     </div>
   </section>
@@ -110,10 +88,10 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <!-- ======================================================= WHY JOIN == -->
   <section class="band band--alt">
     <div class="wrap">
-      <h2 class="section-title centered">Why Join Sapient?</h2>
+      <h2 class="section-title centered">{home.whyJoin.title}</h2>
       <div class="reasons">
         {
-          reasons.map((r) => (
+          home.whyJoin.items.map((r) => (
             <article>
               <img src={r.image} alt="" loading="lazy" />
               <h3>{r.title}</h3>
@@ -128,29 +106,18 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <section class="band" id="join">
     <div class="wrap join">
       <a class="card join__board" href="/editorial-board">
-        <img src="/images/meet-the-team.jpg" alt="" loading="lazy" />
-        <span>Meet the Board</span>
+        <img src={home.join.boardCardImage} alt="" loading="lazy" />
+        <span>{home.join.boardCardLabel}</span>
       </a>
       <div class="join__copy centered">
-        <h2 class="section-title">Join the Sapient Team</h2>
+        <h2 class="section-title">{home.join.title}</h2>
         <div class="prose">
-          <p>
-            No experience in biological anthropology necessary! All humans are
-            welcome.
-          </p>
-          <p>
-            Join our student group sponsored by the Ecology, Evolution, and
-            Environmental Biology Department (E3B) at Columbia University.
-          </p>
-          <p>
-            Seeking Board Editors, Illustrators, Hominin Hub contributors, and
-            more!
-          </p>
+          {home.join.paragraphs.map((p) => <p set:html={inline(p)} />)}
         </div>
       </div>
       <a class="card join__editor" href={`mailto:${site.email}`}>
-        <img src="/images/letter-from-editor.jpg" alt="" loading="lazy" />
-        <span>Contact the Editor</span>
+        <img src={home.join.editorCardImage} alt="" loading="lazy" />
+        <span>{home.join.editorCardLabel}</span>
       </a>
     </div>
   </section>
@@ -159,18 +126,18 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <section class="band band--alt" id="submit">
     <div class="wrap submit">
       <div class="submit__copy">
-        <h2 class="section-title">Submit to Sapient</h2>
+        <h2 class="section-title">{home.submit.title}</h2>
         <p class="submit__status">{cycle.statusLine}</p>
         <p class="lead">{cycle.blurb}</p>
-        <p><strong>Submission deadline: {cycle.deadline}</strong></p>
+        <p><strong>{home.submit.deadlineLabel} {cycle.deadline}</strong></p>
         <p>
-          Submissions accepted through this
-          <a href={site.submitFormUrl}>google form</a> — or via email at
+          {home.submit.acceptedText}
+          <a href={site.submitFormUrl}>{home.submit.formLinkText}</a> {home.submit.emailText}
           <a href={`mailto:${site.email}?subject=Submission`}>{site.email}</a>
         </p>
         <p class="submit__cta">
-          <a class="btn" href={site.submitFormUrl}>Click to Submit</a>
-          <a class="btn" href={site.flyerUrl} download>Download Our Flyer Here</a>
+          <a class="btn" href={site.submitFormUrl}>{home.submit.submitButton}</a>
+          <a class="btn" href={site.flyerUrl} download>{home.submit.flyerButton}</a>
         </p>
       </div>
       <a class="submit__flyer" href={site.flyerUrl} download>
@@ -188,9 +155,9 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
   <!-- ====================================================== CONTACT ==== -->
   <section class="band" id="contact">
     <div class="wrap centered stack-center">
-      <h2 class="section-title" style="margin-bottom:0;">Questions?</h2>
+      <h2 class="section-title" style="margin-bottom:0;">{home.contact.title}</h2>
       <img
-        src="/images/questions.jpg"
+        src={home.contact.image}
         alt=""
         width="241"
         height="233"
@@ -199,7 +166,7 @@ const latest = volumes.find((v) => v.current) ?? volumes[0];
       />
       <div>
         <h3 style="text-transform:none; letter-spacing:.03em; font-size:1.2rem;">
-          Email us directly at
+          {home.contact.emailLine}
         </h3>
         <p style="font-size:1.15rem;">
           <a href={`mailto:${site.email}`}>{site.email}</a>

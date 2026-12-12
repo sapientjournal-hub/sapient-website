@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import board from "../data/board.json";
+import { pages } from "../data/site";
 ---
 
 <Base title="Editorial Board">
@@ -26,7 +27,7 @@ import board from "../data/board.json";
 
   <section class="band band--alt">
     <div class="wrap">
-      <h2 class="section-title centered">Alumni</h2>
+      <h2 class="section-title centered">{pages.board.alumniTitle}</h2>
       <div class="people">
         {
           board.alumni.map((m) => (

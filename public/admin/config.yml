@@ -104,3 +104,141 @@ collections:
               - { label: Subheading, name: subheading, widget: string }
               - { label: Paragraphs, name: paragraphs, widget: list, field: { label: Paragraph, name: p, widget: text } }
               - { label: Signature, name: signature, widget: string }
+
+  - name: design
+    label: Website design
+    description: "All the other words and pictures on the site. Tip: wrap words in *asterisks* to make them italic."
+    files:
+      - name: home
+        label: Homepage
+        file: src/data/content/home.json
+        fields:
+          - label: Top banner
+            name: hero
+            widget: object
+            fields:
+              - { label: Small heading, name: kicker, widget: string }
+              - { label: Big title, name: title, widget: text, hint: "Press Enter to start a new line." }
+              - { label: Button text, name: buttonPrefix, widget: string, hint: 'Shown before the current volume name, e.g. "Read" → "Read Volume Thirteen".' }
+              - { label: Background picture, name: background, widget: image }
+          - label: About Sapient
+            name: about
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Paragraphs, name: paragraphs, widget: list, field: { label: Paragraph, name: p, widget: text } }
+          - label: Dictionary definition
+            name: definition
+            widget: object
+            fields:
+              - { label: Word, name: word, widget: string }
+              - { label: Pronunciation, name: pronunciation, widget: string }
+              - { label: Part of speech, name: partOfSpeech, widget: string }
+              - { label: Meanings, name: meanings, widget: list, field: { label: Meaning, name: m, widget: string } }
+              - { label: Left picture, name: leftImage, widget: image }
+              - { label: Right picture, name: rightImage, widget: image }
+          - label: Research topics
+            name: topics
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - label: Topics
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: Topic, name: title, widget: string }
+                  - { label: Picture, name: image, widget: image }
+          - label: What is Biological Anthropology?
+            name: whatIs
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Paragraphs, name: paragraphs, widget: list, field: { label: Paragraph, name: p, widget: text } }
+          - label: Why join
+            name: whyJoin
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - label: Reasons
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: Reason, name: title, widget: string }
+                  - { label: Picture, name: image, widget: image }
+          - label: Join the team
+            name: join
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Paragraphs, name: paragraphs, widget: list, field: { label: Paragraph, name: p, widget: text } }
+              - { label: Left card text, name: boardCardLabel, widget: string, hint: "Links to the Editorial Board page." }
+              - { label: Left card picture, name: boardCardImage, widget: image }
+              - { label: Right card text, name: editorCardLabel, widget: string, hint: "Opens an email to the journal." }
+              - { label: Right card picture, name: editorCardImage, widget: image }
+          - label: Submit section
+            name: submit
+            widget: object
+            hint: "The status line, blurb, deadline, form link and flyer are under Journal & board → Volumes & submissions."
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Deadline label, name: deadlineLabel, widget: string }
+              - { label: Text before form link, name: acceptedText, widget: string }
+              - { label: Form link text, name: formLinkText, widget: string }
+              - { label: Text before email, name: emailText, widget: string }
+              - { label: Submit button, name: submitButton, widget: string }
+              - { label: Flyer button, name: flyerButton, widget: string }
+          - label: Questions / contact
+            name: contact
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Line above the email address, name: emailLine, widget: string }
+              - { label: Picture, name: image, widget: image }
+
+      - name: site
+        label: Site-wide (menu, logo, footer)
+        file: src/data/content/site.json
+        fields:
+          - { label: Site name, name: name, widget: string, hint: "Used in browser tabs, e.g. \"Journal | Sapient Journal\"." }
+          - { label: Homepage browser-tab title, name: title, widget: string }
+          - { label: Search-engine description, name: description, widget: text, hint: "The summary Google shows under the site's name." }
+          - { label: Contact email, name: email, widget: string }
+          - { label: Logo (top left), name: logo, widget: image }
+          - label: Menu labels
+            name: nav
+            widget: object
+            hint: "Where each menu item links to is fixed; only the wording changes."
+            fields:
+              - { label: About, name: about, widget: string }
+              - { label: Journal, name: journal, widget: string }
+              - { label: Submit, name: submit, widget: string }
+              - { label: Editorial Board, name: board, widget: string }
+              - { label: The Hominin Hub, name: hub, widget: string }
+              - { label: Contact, name: contact, widget: string }
+          - { label: Footer credit, name: credit, widget: text }
+
+      - name: pages
+        label: Other page headings
+        file: src/data/content/pages.json
+        fields:
+          - label: Journal page
+            name: journal
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: Read button, name: readButton, widget: string }
+              - { label: Previous volumes heading, name: previousTitle, widget: string }
+          - label: Editorial board page
+            name: board
+            widget: object
+            hint: "The main heading, members, advisor and letter are under Journal & board → Editorial board."
+            fields:
+              - { label: Alumni heading, name: alumniTitle, widget: string }
+          - label: Hominin Hub
+            name: hub
+            widget: object
+            fields:
+              - { label: Heading, name: title, widget: string }
+              - { label: '"Back to all posts" link', name: backLink, widget: string }

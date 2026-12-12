@@ -19,6 +19,11 @@ there you can:
 | Open or close submissions | *Journal & board → Volumes & submissions* |
 | Publish a new volume PDF | *Journal & board → Volumes & submissions* |
 | Update the board for a new year | *Journal & board → Editorial board* |
+| Change homepage text or pictures | *Website design → Homepage* |
+| Change menu labels, logo, contact email, footer | *Website design → Site-wide* |
+| Change headings on the Journal, Board, Hub pages | *Website design → Other page headings* |
+
+In any text, wrap words in `*asterisks*` to make them italic.
 
 Saving publishes a change to GitHub; the site rebuilds itself in about a
 minute. Nothing you do in the editor can break the site permanently — every

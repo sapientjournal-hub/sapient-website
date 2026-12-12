@@ -1,12 +1,12 @@
 ---
-import { nav } from "../data/site";
+import { nav, site } from "../data/site";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="/" class="site-logo" aria-label="Sapient Journal home">
-      <img src="/images/logo-monkey-selfie.jpg" alt="Sapient Journal" width="62" height="62" />
+    <a href="/" class="site-logo" aria-label={`${site.name} home`}>
+      <img src={site.logo} alt={site.name} width="62" height="62" />
     </a>
     <nav class="site-nav" aria-label="Primary">
       <ul>

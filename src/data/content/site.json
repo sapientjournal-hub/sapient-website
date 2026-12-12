@@ -1,0 +1,16 @@
+{
+  "name": "Sapient Journal",
+  "title": "Columbia University | Sapient Journal",
+  "description": "Columbia University's undergraduate journal of biological anthropology. Founded in 2012 and run by Columbia students since.",
+  "email": "sapientjournal@gmail.com",
+  "logo": "/images/logo-monkey-selfie.jpg",
+  "nav": {
+    "about": "About",
+    "journal": "Journal",
+    "submit": "Submit",
+    "board": "Editorial Board",
+    "hub": "The Hominin Hub",
+    "contact": "Contact"
+  },
+  "credit": "Website designed by Max Rose Zimberg and Ruby Mustill. Inspired by prior web design by Sheryl Crespo."
+}
