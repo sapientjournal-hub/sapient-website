@@ -261,21 +261,6 @@ h4 {
   border-color: #f2f0ec;
 }
 
-.hero__logos {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 2rem;
-  margin-bottom: 10px;
-}
-
-.hero__logos img {
-  height: 46px;
-  width: auto;
-  object-fit: contain;
-}
-
 /* --------------------------------------------------------------- entry - */
 
 .entry {
@@ -744,20 +729,6 @@ h4 {
   line-height: 2;
   max-width: 46rem;
   margin: 0 auto 2rem;
-}
-
-.site-footer__logos {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 2rem;
-}
-
-.site-footer__logos img {
-  height: 44px;
-  width: auto;
-  object-fit: contain;
 }
 
 /* -------------------------------------------------------------- utils -- */
